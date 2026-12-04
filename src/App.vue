@@ -226,7 +226,7 @@ if (import.meta.env.DEV) {
 
   
 :root {
-  color-scheme: light dark;
+  /* color-scheme: light dark; */
   font-size: 14pt;
 }
 
