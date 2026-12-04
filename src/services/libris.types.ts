@@ -39,6 +39,7 @@ export type Item = {
   heldBy: BibliographyLibrary;
   subject?: Subject[];
   summary?: Labels[];
+  "librissearch:itemStatement": string;
 };
 
 export type BibliographyLibrary = {

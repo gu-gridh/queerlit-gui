@@ -271,7 +271,7 @@ function processInstance(item: L.Instance): WorkFromLibris {
   const queerlitItem = item["@reverse"].itemOf?.find(
     (l) => l.heldBy["@id"] == "https://libris.kb.se/library/QLIT",
   )!;
-  processed.motivation = unarray(unarray(queerlitItem.summary)?.label);
+  processed.motivation = unarray(unarray(queerlitItem["librissearch:itemStatement"]));
 
   // For the subject terms nested here, Libris only gives the @id.
   // The QLIT terms are important enough that we will load labels from the QLIT backend.
