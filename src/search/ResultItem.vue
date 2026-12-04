@@ -97,9 +97,9 @@ const terms = computed(() => sortTerms(props.terms));
           />
         </div>
 
-        <div v-if="summary" class="my-2 text-sm">
+        <!-- div v-if="summary" class="my-2 text-sm">
           {{ ellipsis(summary) }}
-        </div>
+        </div -->
 
         <div v-if="motivation" class="my-2 text-sm italic">
           {{ ellipsis(motivation) }}
